@@ -1,0 +1,1 @@
+Distributed under **MIT** by [Jensen Bernard](https://github.com/Jense5).
