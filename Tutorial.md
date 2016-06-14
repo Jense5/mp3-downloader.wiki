@@ -8,7 +8,7 @@ $ sudo npm install -g mp3-downloader
 ```
 After installation, you can check if Captusi is installed correctly and see if you are running the newest version. To do so, just call the captusi command, together with the `--version` option.
 ```js
-$ captusi --verison
+$ captusi --version
 ```
 
 #### Description
