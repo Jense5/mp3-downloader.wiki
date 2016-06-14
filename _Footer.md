@@ -1,1 +1,1 @@
-Distributed under **MIT** by [Jensen Bernard](https://github.com/Jense5).
+Distributed under **MIT** - [Jensen Bernard](https://twitter.com/PreShove).
