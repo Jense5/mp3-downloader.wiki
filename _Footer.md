@@ -1,1 +1,1 @@
-Distributed under **MIT** - [Jensen Bernard](https://twitter.com/PreShove).
+Distributed under **MIT** - [Jensen Bernard](https://twitter.com/PreShove)
